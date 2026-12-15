@@ -1,0 +1,37 @@
+date,description,category,amount,type
+2026-01-02,PG rent apartment,Rent,12000,Expense
+2026-01-04,Metro card recharge,Transport,500,Expense
+2026-01-06,SBI debit card grocery purchase,Groceries,2400,Expense
+2026-01-08,Dominos pizza,Food,850,Expense
+2026-01-10,Mobile recharge,Utilities,499,Expense
+2026-01-12,Amazon purchase,Shopping,1800,Expense
+2026-01-15,Gym membership,Health,1500,Expense
+2026-01-18,Electricity bill,Utilities,2200,Expense
+2026-01-20,Grocery store,Groceries,1200,Expense
+2026-01-25,Cafe coffee,Food,450,Expense
+2026-01-28,Office bus pass,Transport,750,Expense
+2026-01-30,Amazon refund,Shopping,300,Refund
+2026-02-01,PG rent apartment,Rent,12000,Expense
+2026-02-03,Uber to college,Transport,350,Expense
+2026-02-05,Unknown local store,Uncategorised,650,Expense
+2026-02-07,BigBasket groceries,Groceries,2800,Expense
+2026-02-10,Internet bill,Utilities,899,Expense
+2026-02-12,Restaurant dinner,Food,1350,Expense
+2026-02-15,Pharmacy medicine,Health,620,Expense
+2026-02-18,Petrol,Transport,2000,Expense
+2026-02-20,Movie tickets,Entertainment,900,Expense
+2026-02-22,Clothing store,Shopping,2200,Expense
+2026-02-27,Monthly grocery market,Groceries,950,Expense
+2026-02-28,Supermarket refund,Groceries,180,Refund
+2026-03-01,PG rent apartment,Rent,12000,Expense
+2026-03-03,Metro card recharge,Transport,500,Expense
+2026-03-05,Swiggy lunch,Food,650,Expense
+2026-03-08,BigBasket grocery order,Groceries,3100,Expense
+2026-03-10,Water and electricity,Utilities,2600,Expense
+2026-03-12,Book purchase,Education,1100,Expense
+2026-03-15,Cab to college,Transport,420,Expense
+2026-03-18,Medical checkup,Health,800,Expense
+2026-03-20,Concert tickets,Entertainment,1500,Expense
+2026-03-22,Online shopping,Shopping,1600,Expense
+2026-03-25,Pharmacy bill,Uncategorised,430,Expense
+2026-03-28,Food refund,Food,150,Refund
